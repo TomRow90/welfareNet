@@ -1,0 +1,43 @@
+Package: welfareNet
+Title: Estimates dependency networks for animal behaviour and welfare data 
+  (or other discplines with mixed data)
+Version: 0.1.0
+Authors@R: 
+    person("Tom", "Rowland", , "trowland@Lincoln.ac.uk", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0001-8420-4526"))
+Description: This package makes network analyses and simulation studies accessible to applied researchers, 
+  being particularly useful for animal behaviour and welfare scientists. It primarily implements zero-order 
+  dependency network estimation, analysis and comparison, which can be performed in a Frequentist or Fuzzy 
+  Bayesian framework. It also contains an R shiny app for helping researchers conduct simulation studies to aid 
+  decisions on which pairwise markov random field model to use and estimated sample size requirements.
+Imports:
+    corpcor (>= 1.6.10),
+    dagitty (>= 0.3-4),
+    gRbase (>= 2.0.3),
+    pbapply (>= 1.7-2),
+    qgraph (>= 1.9.8),
+    huge (>= 1.3.5),
+    igraph (>= 2.0.3),
+    NetworkToolbox (>= 1.4.2),
+    energy (>= 1.7-12),
+    cdcsis (>= 2.0.5),
+    pcal (>= 1.0.0),
+    matrixcalc (>= 1.0-6),
+    mvtnorm (>= 1.3-3),
+    ppcor (>= 1.1),
+    poibin (>= 1.6),
+    BGGM (>= 2.1.6),
+    BDgraph (>= 2.74),
+    BMGM (>= 0.1.1),
+    bootnet (>= 1.6),
+    mgm (>= 1.2-15),
+    parSim (>= 0.3.1)
+License: GPL-2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+URL: https://github.com/TomRow90/welfareNet
+BugReports: https://github.com/TomRow90/welfareNet/issues
+Depends: 
+    R (>= 3.5)
+LazyData: true
