@@ -65,7 +65,7 @@ proportion.neg <- function(net) mean(net[lower.tri(net)] < 0)
 #' @param net The estimated network structure
 #' @return numeric average unweighted clustering coefficient
 #'
-#' #' @references Christensen, A. P. (2018). NetworkToolbox: Methods and measures for brain,
+#' @references Christensen, A. P. (2018). NetworkToolbox: Methods and measures for brain,
 #' cognitive, and psychometric network analysis in R. The R Journal, 10, 422-439.
 #' https://doi.org/10.32614/RJ-2018-065
 #'

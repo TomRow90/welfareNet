@@ -36,9 +36,7 @@
 #'   \item{\code{method}}{character specifying type of dependence}
 #'  }
 #'
-#'  @references Rizzo M, Szekely G (2024) energy: E-Statistics: Multivariate Inference via the
-#'  Energy of Data. doi:10.32614/CRAN.package.energy R package version 1.7-12,
-#'  <https://CRAN.R-project.org/package=energy>.
+#' @references Rizzo M, Szekely G (2024) energy: E-Statistics: Multivariate Inference via the Energy of Data. doi:10.32614/CRAN.package.energy R package version 1.7-12, <https://CRAN.R-project.org/package=energy>.
 #'
 #' @examples
 #'

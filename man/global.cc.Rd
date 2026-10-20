@@ -11,11 +11,12 @@ global.cc(net)
 }
 \value{
 numeric average unweighted clustering coefficient
-
-#' @references Christensen, A. P. (2018). NetworkToolbox: Methods and measures for brain,
-cognitive, and psychometric network analysis in R. The R Journal, 10, 422-439.
-https://doi.org/10.32614/RJ-2018-065
 }
 \description{
 Uses \pkg{NetworkToolbox} to compute the average unweighted clustering coefficient
+}
+\references{
+Christensen, A. P. (2018). NetworkToolbox: Methods and measures for brain,
+cognitive, and psychometric network analysis in R. The R Journal, 10, 422-439.
+https://doi.org/10.32614/RJ-2018-065
 }

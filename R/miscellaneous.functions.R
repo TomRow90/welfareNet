@@ -8,7 +8,8 @@
 #'
 #' @return the permuted null distribution
 #'
-#' @export
+#' @noRd
+
 
 extract.property <- function(perms, property) {
 
@@ -28,7 +29,7 @@ extract.property <- function(perms, property) {
 #'
 #' @return the permutation test one sided P value
 #'
-#' @export
+#' @noRd
 
 one.sided.p.function <- function(perms, emp.diff) {
 
@@ -52,7 +53,7 @@ one.sided.p.function <- function(perms, emp.diff) {
 #'
 #' @return the permutation test two sided P value
 #'
-#' @export
+#' @noRd
 
 two.sided.p.function <- function(perms, emp.diff) {
 

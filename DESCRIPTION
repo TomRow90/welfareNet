@@ -31,7 +31,18 @@ Imports:
     BMGM (>= 0.1.1),
     bootnet (>= 1.6),
     mgm (>= 1.2-15),
-    parSim (>= 0.3.1)
+    parSim (>= 0.3.1),
+    shiny (>= 1.13.0),
+    shinythemes (>= 1.2.0),
+    shinyMatrix (>= 0.8.1),
+    ggplot2 (>= 4.0.3),
+    purrr (>= 1.2.2),
+    patchwork (>= 1.3.2),
+    splines2 (>= 0.5.4),
+    scam (>= 1.2-22),
+    copula (>= 1.1-7),
+    grid (>= 4.5.2),
+    quadprog (>= 1.5-8)
 License: GPL-2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
